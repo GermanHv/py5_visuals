@@ -1,0 +1,24 @@
+name: py5-visuals
+channels:
+  - pkgs/main
+dependencies:
+  - openjdk=17
+  - pip
+  - python=3.11
+  - pip:
+    - autopep8==2.3.2
+    - certifi==2026.7.22
+    - charset-normalizer==3.5.1
+    - idna==3.19
+    - jpype1==1.7.1
+    - line_profiler==5.0.2
+    - numpy==2.4.6
+    - pillow==12.3.0
+    - py5==0.10.11a0
+    - pycodestyle==2.14.0
+    - requests==2.34.2
+    - stackprinter==0.2.13
+    - typing_extensions==4.16.0
+    - urllib3==2.7.0
+
+prefix: "/home/vortixe/miniconda3/envs/py5-visuals"
